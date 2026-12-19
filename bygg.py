@@ -174,9 +174,39 @@ def sort_key(c):
     return (ORDER.index(c[1]), 0, name.lower())
 
 
+# Utvalda lagliga gratiskanaler ur iptv-orgs världslista (adressen hämtas på nytt varje natt).
+WORLD = "https://iptv-org.github.io/iptv/index.m3u"
+WORLD_PICK = {
+    "ESPN8: The Ocho": ("ESPN8 The Ocho – Udda sporter", "Sport", "minTV.ocho",
+                        "ESPN:s gratiskanal med udda och ovanliga sporter: allt från käpphästhoppning "
+                        "och dodgeball till tävlingsätning. Officiell gratisström."),
+    "Fox Sports News": ("Fox Sports News – Australiska sportnyheter", "Sport", "minTV.foxsportsnews",
+                        "Australiska sportnyheter dygnet runt: AFL, NRL, cricket, fotboll och "
+                        "motorsport. Officiell ström via Sky News Australia."),
+}
+
+
+def world_channels():
+    lines = get(WORLD).decode("utf-8").splitlines()
+    out, found = [], set()
+    for i, l in enumerate(lines):
+        if not l.startswith("#EXTINF"):
+            continue
+        name = clean(re.search(r",([^,\"]*)$", l).group(1))
+        if name not in WORLD_PICK or name in found:
+            continue
+        j = i + 1
+        while lines[j].startswith("#"):
+            j += 1
+        found.add(name)
+        logo = (re.search(r'tvg-logo="([^"]*)"', l) or [None, ""])[1]
+        out.append((*WORLD_PICK[name], lines[j], logo))
+    return out
+
+
 def main():
     others, org_pluto = iptv_org_channels()
-    chans = [(*f, "") for f in FIXED] + others
+    chans = [(*f, "") for f in FIXED] + others + world_channels()
     pl = pluto_channels()
     pl_ids = {p[2] for p in pl}
     # Pluto-kanaler från iptv-org som inte finns i Pluto-tablån läggs till ändå.
