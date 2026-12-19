@@ -1,0 +1,22 @@
+name: Uppdatera spellista och tablå
+on:
+  schedule:
+    - cron: "0 4 * * *"   # varje natt
+  workflow_dispatch:       # går att köra för hand
+permissions:
+  contents: write
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python bygg.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add minTV.m3u tabla-extra.xml
+          git diff --cached --quiet || git commit -m "Uppdatera kanaler"
+          git push
