@@ -33,10 +33,14 @@ https://jmp2.uk/plu-6941232c8f110ea18cd8a656.m3u8
 https://jmp2.uk/plu-66461f433d173b000805eeeb.m3u8
 #EXTINF:-1 tvg-id="67a23bb777796f00080edaec" tvg-name="Dominance FC TV" tvg-logo="https://images.pluto.tv/channels/67a23bb777796f00080edaec/colorLogoPNG_1750773346598.png" group-title="Sport",Dominance FC TV
 https://jmp2.uk/plu-67a23bb777796f00080edaec.m3u8
+#EXTINF:-1 tvg-id="minTV.ocho" tvg-name="ESPN8 The Ocho – Udda sporter" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sport",ESPN8 The Ocho – Udda sporter
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="660bfcd07bcd860008796ae8" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfcd07bcd860008796ae8/colorLogoPNG_1750064568643.png" group-title="Sport",FIFA+
 https://jmp2.uk/plu-660bfcd07bcd860008796ae8.m3u8
 #EXTINF:-1 tvg-id="6a6772af1b1c90d8bf8609a7" tvg-name="FloHockey 24/7" tvg-logo="https://images.pluto.tv/channels/6a6772af1b1c90d8bf8609a7/colorLogoPNG_1785825136136.png" group-title="Sport",FloHockey 24/7
 https://jmp2.uk/plu-6a6772af1b1c90d8bf8609a7.m3u8
+#EXTINF:-1 tvg-id="minTV.foxsportsnews" tvg-name="Fox Sports News – Australiska sportnyheter" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="Sport",Fox Sports News – Australiska sportnyheter
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="68dfa3e2cc3c6cd904052c41" tvg-name="Handboll Highlights" tvg-logo="https://images.pluto.tv/channels/68dfa3e2cc3c6cd904052c41/colorLogoPNG_1761838923264.png" group-title="Sport",Handboll Highlights
 https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8
 #EXTINF:-1 tvg-id="686faf533ffa5e0c912688e7" tvg-name="Handboll Live" tvg-logo="https://images.pluto.tv/channels/686faf533ffa5e0c912688e7/colorLogoPNG_1762169254016.png" group-title="Sport",Handboll Live
