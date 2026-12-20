@@ -35,7 +35,7 @@ SUSPECT_REASON = ("⚠ Strömmen kommer inte från kanalens egen server utan fr�
 # (namn, grupp, tablå-id, beskrivning för egen tablå eller None om riktig tablå finns, ström)
 SVT = "https://svt-live-channel.akamaized.net/{}/master-fmp4.m3u8?defaultSubLang=1&format=hls"
 FIXED = [
-    ("SVT Barn / SVT24", "Svenska kanaler", "SVTB/SVT24.se", None, SVT.format("l6/se/svtb")),
+    ("SVT Barn / SVT24", "Svenska kanaler", "SVTB/SVT24.se", None, SVT.format("l5/se/svtb")),
 ]
 # ALLA kanaler i iptv-org-listan tas med. Den här tabellen ger bara enklare namn,
 # svensk grupp och tablå. iptv-org-namn (utan upplösning m.m.) -> (namn, grupp, tablå-id, beskrivning)
