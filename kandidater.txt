@@ -1,0 +1,24 @@
+# Baslista med strömkandidater. svt.py provar raderna under varje kanal
+# uppifrån och ner och lägger den första som fungerar i svt-exempel.m3u.
+#
+# [Kanalnamn | tablå-id | grupp]   startar en ny kanal (tablå-id och grupp får utelämnas)
+# https://...m3u8                  en adress att prova
+# svt:ch-svt1                      fråga SVT:s API efter kanalens aktuella adress
+# Rader som börjar med # ignoreras.
+
+[SVT1 | SVT1.se | SVT]
+svt:ch-svt1
+https://svt-live-channel.akamaized.net/l3/se/svt1/master-fmp4.m3u8?format=hls&defaultSubLang=1
+
+[SVT2 | SVT2.se | SVT]
+svt:ch-svt2
+https://svt-live-channel.akamaized.net/l5/se/svt2/master-fmp4.m3u8?format=hls&defaultSubLang=1
+
+[SVT Barn / SVT24 | SVTBarn.se | SVT]
+svt:ch-barnkanalen
+https://svt-live-channel.akamaized.net/l5/se/svtb/master-fmp4.m3u8?format=hls&defaultSubLang=1
+https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?format=hls&defaultSubLang=1
+
+[Kunskapskanalen | Kunskapskanalen.se | SVT]
+svt:ch-kunskapskanalen
+https://svt-live-channel.akamaized.net/l5/se/svtk/master-fmp4.m3u8?format=hls&defaultSubLang=1
