@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="SVT1.se" group-title="SVT",SVT1
-https://svt-live-channel.akamaized.net/l3/se/svt1/master-fmp4.m3u8?format=hls&defaultSubLang=1
+https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?format=hls&defaultSubLang=1
 #EXTINF:-1 tvg-id="SVT2.se" group-title="SVT",SVT2
-https://svt-live-channel.akamaized.net/l5/se/svt2/master-fmp4.m3u8?format=hls&defaultSubLang=1
+https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?format=hls&defaultSubLang=1
 #EXTINF:-1 tvg-id="SVTBarn.se" group-title="SVT",SVT Barn / SVT24
-https://svt-live-channel.akamaized.net/l5/se/svtb/master-fmp4.m3u8?format=hls&defaultSubLang=1
+https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?format=hls&defaultSubLang=1
 #EXTINF:-1 tvg-id="Kunskapskanalen.se" group-title="SVT",Kunskapskanalen
-https://svt-live-channel.akamaized.net/l5/se/svtk/master-fmp4.m3u8?format=hls&defaultSubLang=1
+https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?format=hls&defaultSubLang=1
