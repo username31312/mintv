@@ -4,7 +4,7 @@ https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLan
 #EXTINF:-1 tvg-id="SVT2.se" tvg-name="SVT2" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="Svenska kanaler",SVT2
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="SVTB/SVT24.se" tvg-name="SVT Barn / SVT24" tvg-logo="" group-title="Svenska kanaler",SVT Barn / SVT24
-https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
+https://svt-live-channel.akamaized.net/l5/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="Kunskapskanalen.se" tvg-name="Kunskapskanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Kunskapskanalen_2017.svg/960px-Kunskapskanalen_2017.svg.png" group-title="Svenska kanaler",Kunskapskanalen
 https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="61de8fa251cca800076dde41" tvg-name="Bloomberg TV+" tvg-logo="https://images.pluto.tv/channels/61de8fa251cca800076dde41/colorLogoPNG.png" group-title="Nyheter",Bloomberg TV+
@@ -147,6 +147,8 @@ https://jmp2.uk/plu-69143e7b0d121b44adfa1ff9.m3u8
 https://jmp2.uk/plu-6512d6a0a1217e00092c1214.m3u8
 #EXTINF:-1 tvg-id="630483153a21200007f1920f" tvg-name="Best of The Drew Barrymore Show" tvg-logo="https://images.pluto.tv/channels/630483153a21200007f1920f/colorLogoPNG.png" group-title="Serier & drama",Best of The Drew Barrymore Show
 https://jmp2.uk/plu-630483153a21200007f1920f.m3u8
+#EXTINF:-1 tvg-id="61c187ef1efe1b0007571711" tvg-name="BET" tvg-logo="https://images.pluto.tv/channels/61c187ef1efe1b0007571711/colorLogoPNG.png" group-title="Serier & drama",BET
+https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8
 #EXTINF:-1 tvg-id="6964b9e19bf57be1537fc7d7" tvg-name="Bull" tvg-logo="https://images.pluto.tv/channels/6964b9e19bf57be1537fc7d7/colorLogoPNG_1770901125039.png" group-title="Serier & drama",Bull
 https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8
 #EXTINF:-1 tvg-id="65d724a9d8adfa00086c8ae9" tvg-name="Come Dine with Me" tvg-logo="https://images.pluto.tv/channels/65d724a9d8adfa00086c8ae9/colorLogoPNG.png" group-title="Serier & drama",Come Dine with Me
@@ -173,6 +175,8 @@ https://jmp2.uk/plu-61814b9a9704450007e52316.m3u8
 https://jmp2.uk/plu-618124b2e53c8d00077b37f8.m3u8
 #EXTINF:-1 tvg-id="69afee7a3bd16a4ed071080d" tvg-name="From Dusk Till Dawn: The Series" tvg-logo="https://images.pluto.tv/channels/69afee7a3bd16a4ed071080d/colorLogoPNG_1778675522972.png" group-title="Serier & drama",From Dusk Till Dawn: The Series
 https://jmp2.uk/plu-69afee7a3bd16a4ed071080d.m3u8
+#EXTINF:-1 tvg-id="61c19099bf8c520007a93cff" tvg-name="Frusna Vägar" tvg-logo="https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoPNG.png" group-title="Serier & drama",Frusna Vägar
+https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 #EXTINF:-1 tvg-id="619e4726b9997a00072a4059" tvg-name="Ghost Dimension" tvg-logo="https://images.pluto.tv/channels/619e4726b9997a00072a4059/colorLogoPNG.png" group-title="Serier & drama",Ghost Dimension
 https://jmp2.uk/plu-619e4726b9997a00072a4059.m3u8
 #EXTINF:-1 tvg-id="61c1871dac860c0007684974" tvg-name="Hell's Kitchen" tvg-logo="https://images.pluto.tv/channels/61c1871dac860c0007684974/colorLogoPNG.png" group-title="Serier & drama",Hell's Kitchen
@@ -217,8 +221,6 @@ https://jmp2.uk/plu-6a4279d93a25d6cec631d16a.m3u8
 https://jmp2.uk/plu-6a427149d8d4ec52059410dc.m3u8
 #EXTINF:-1 tvg-id="6a4273973a25d6cec631bee0" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/6a4273973a25d6cec631bee0/colorLogoPNG_1782739943434.png" group-title="Serier & drama",Star Trek: Voyager
 https://jmp2.uk/plu-6a4273973a25d6cec631bee0.m3u8
-#EXTINF:-1 tvg-id="61c18ec6ac860c0007684981" tvg-name="Stugfixarna Norge" tvg-logo="https://images.pluto.tv/channels/61c18ec6ac860c0007684981/colorLogoPNG.png" group-title="Serier & drama",Stugfixarna Norge
-https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8
 #EXTINF:-1 tvg-id="63c95491808b740007608a74" tvg-name="Tareq Taylor's Nordic Cookery" tvg-logo="https://images.pluto.tv/channels/63c95491808b740007608a74/colorLogoPNG.png" group-title="Serier & drama",Tareq Taylor's Nordic Cookery
 https://jmp2.uk/plu-63c95491808b740007608a74.m3u8
 #EXTINF:-1 tvg-id="69afecd4686531d5faac86e2" tvg-name="The 4400" tvg-logo="https://images.pluto.tv/channels/69afecd4686531d5faac86e2/colorLogoPNG_1776175930155.png" group-title="Serier & drama",The 4400
@@ -253,8 +255,6 @@ https://jmp2.uk/plu-6964b7e007ea70192df28d43.m3u8
 https://jmp2.uk/plu-6486e8b48e3c0a0008e56914.m3u8
 #EXTINF:-1 tvg-id="672e16f5daad7f0008929a0d" tvg-name="Becker" tvg-logo="https://images.pluto.tv/channels/672e16f5daad7f0008929a0d/colorLogoPNG_1731073889977.png" group-title="Humor",Becker
 https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8
-#EXTINF:-1 tvg-id="61c187ef1efe1b0007571711" tvg-name="BET" tvg-logo="https://images.pluto.tv/channels/61c187ef1efe1b0007571711/colorLogoPNG.png" group-title="Humor",BET
-https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8
 #EXTINF:-1 tvg-id="65cba7b1ec452d0008acbed8" tvg-name="Broad City" tvg-logo="https://images.pluto.tv/channels/65cba7b1ec452d0008acbed8/colorLogoPNG.png" group-title="Humor",Broad City
 https://jmp2.uk/plu-65cba7b1ec452d0008acbed8.m3u8
 #EXTINF:-1 tvg-id="66a7ab4dcd0d3100084395b4" tvg-name="Caroline in the City" tvg-logo="https://images.pluto.tv/channels/66a7ab4dcd0d3100084395b4/colorLogoPNG.png" group-title="Humor",Caroline in the City
@@ -383,8 +383,6 @@ https://jmp2.uk/plu-65788611a620e30008fe36ff.m3u8
 https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8
 #EXTINF:-1 tvg-id="6b08502680b0f280eecdac1c" tvg-name="Familjen Lundell" tvg-logo="https://images.pluto.tv/channels/6b08502680b0f280eecdac1c/colorLogoPNG_1796388183583.png" group-title="Reality",Familjen Lundell
 https://jmp2.uk/plu-6b08502680b0f280eecdac1c.m3u8
-#EXTINF:-1 tvg-id="61c19099bf8c520007a93cff" tvg-name="Frusna Vägar" tvg-logo="https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoPNG.png" group-title="Reality",Frusna Vägar
-https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 #EXTINF:-1 tvg-id="64424be3e94c380008d0a66d" tvg-name="Geordie Shore" tvg-logo="https://images.pluto.tv/channels/64424be3e94c380008d0a66d/colorLogoPNG.png" group-title="Reality",Geordie Shore
 https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8
 #EXTINF:-1 tvg-id="655caa815812e80008884322" tvg-name="Hot Ones" tvg-logo="https://images.pluto.tv/channels/655caa815812e80008884322/colorLogoPNG_1756234606437.png" group-title="Reality",Hot Ones
@@ -483,6 +481,8 @@ https://jmp2.uk/plu-662a26cb5a402e00086b2801.m3u8
 https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8
 #EXTINF:-1 tvg-id="69b16e2b65c1df7564fc750b" tvg-name="Space Live" tvg-logo="https://images.pluto.tv/channels/69b16e2b65c1df7564fc750b/colorLogoPNG_1775118637657.png" group-title="Dokumentär & livsstil",Space Live
 https://jmp2.uk/plu-69b16e2b65c1df7564fc750b.m3u8
+#EXTINF:-1 tvg-id="61c18ec6ac860c0007684981" tvg-name="Stugfixarna Norge" tvg-logo="https://images.pluto.tv/channels/61c18ec6ac860c0007684981/colorLogoPNG.png" group-title="Dokumentär & livsstil",Stugfixarna Norge
+https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8
 #EXTINF:-1 tvg-id="6a329bb68036fe474a3f3e13" tvg-name="The Bob Ross Channel" tvg-logo="https://images.pluto.tv/channels/6a329bb68036fe474a3f3e13/colorLogoPNG_1782465143682.png" group-title="Dokumentär & livsstil",The Bob Ross Channel
 https://jmp2.uk/plu-6a329bb68036fe474a3f3e13.m3u8
 #EXTINF:-1 tvg-id="minTV.petcollective" tvg-name="The Pet Collective – Djurklipp" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Dokumentär & livsstil",The Pet Collective – Djurklipp
@@ -533,12 +533,20 @@ https://komhls.wns.live/hls/stream.m3u8
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="minTV.nrk3" tvg-name="NRK3 – Norsk public service" tvg-logo="https://i.imgur.com/TNhV2I7.png" group-title="Övrigt",NRK3 – Norsk public service
 https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
+#EXTINF:-1 tvg-id="SVTBarnSVT24.se" tvg-name="SVT Barn/SVT24" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="Övrigt",SVT Barn/SVT24
+https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk" tvg-name="⚠ Disney Channel Scandinavia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Att granska – misstänkt olicensierade",⚠ Disney Channel Scandinavia
+http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-id="Kanal5.se" tvg-name="⚠ Kanal 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" group-title="Att granska – misstänkt olicensierade",⚠ Kanal 5
 http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="Kanal9.se" tvg-name="⚠ Kanal 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" group-title="Att granska – misstänkt olicensierade",⚠ Kanal 9
 http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.se" tvg-name="⚠ National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Att granska – misstänkt olicensierade",⚠ National Geographic
 http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.se" tvg-name="⚠ Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Att granska – misstänkt olicensierade",⚠ Nickelodeon
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="⚠ Nicktoons Scandinavia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Att granska – misstänkt olicensierade",⚠ Nicktoons Scandinavia
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 tvg-id="minTV.nrk1" tvg-name="⚠ NRK1 – Norsk public service" tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="Att granska – misstänkt olicensierade",⚠ NRK1 – Norsk public service
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:-1 tvg-id="minTV.nrk2" tvg-name="⚠ NRK2 – Norsk public service" tvg-logo="https://i.imgur.com/SiAdoK9.png" group-title="Att granska – misstänkt olicensierade",⚠ NRK2 – Norsk public service
@@ -559,10 +567,20 @@ http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 #EXTINF:-1 tvg-id="TV4Guld.se" tvg-name="⚠ TV4 Guld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Guld
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+#EXTINF:-1 tvg-id="TV4Hits.se" tvg-name="⚠ TV4 Hits" tvg-logo="https://i.imgur.com/EPYOSwZ.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Hits
+http://edge01.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
 #EXTINF:-1 tvg-id="TV4Hockey.se" tvg-name="⚠ TV4 Hockey" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Hockey
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
 #EXTINF:-1 tvg-id="TV4Motor.se" tvg-name="⚠ TV4 Motor" tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Motor
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive1.se" tvg-name="⚠ TV4 Sport Live 1" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Sport Live 1
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive2.se" tvg-name="⚠ TV4 Sport Live 2" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Sport Live 2
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive3.se" tvg-name="⚠ TV4 Sport Live 3" tvg-logo="https://i.imgur.com/zkPpXQB.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Sport Live 3
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 tvg-id="TV4SportLive4.se" tvg-name="⚠ TV4 Sport Live 4" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Sport Live 4
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se" tvg-name="⚠ TV4 Sportkanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Sportkanalen
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 #EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="⚠ TV4 Tennis" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Att granska – misstänkt olicensierade",⚠ TV4 Tennis
